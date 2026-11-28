@@ -1,7 +1,21 @@
 {
-  "generated": "2026-11-28T13:52:31.714Z",
+  "generated": "2026-11-28T21:31:33.749Z",
   "count": 5,
   "items": [
+    {
+      "title": "穩定調節性 T 細胞，可逆轉免疫療法引發的發炎反應",
+      "link": "https://technews.tw/2026/11/29/cancer-immunotherapy-has-a-dangerous-side-effect-scientists-may-have-found-a-way-to-stop-it/",
+      "isoDate": "2026-11-28T16:00:48.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "天文學家靠「水分子兆級微波雷射」篩選 21 個星系，為太空望遠鏡指路",
+      "link": "https://technews.tw/2026/11/29/water-megamasers-advance-black-hole-shadow-imaging-research/",
+      "isoDate": "2026-11-28T16:00:14.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
       "link": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
@@ -20,20 +34,6 @@
       "title": "日本市議員補選四張海報全是 AI 生成，暴露選舉法規落後科技現實",
       "link": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/",
       "isoDate": "2026-11-28T07:30:52.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "神經元不到百萬卻會觀察學習，大黃蜂驚人認知能力揭開智慧演化新線索",
-      "link": "https://technews.tw/2026/11/28/bumblebees-may-hold-the-secret-to-how-intelligence-evolved/",
-      "isoDate": "2026-11-28T07:00:23.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "三星侵犯 Maxell 相機專利，Galaxy S25 系列面臨美國進口禁令危機",
-      "link": "https://technews.tw/2026/11/28/samsung-infringes-on-maxell-camera-patents/",
-      "isoDate": "2026-11-28T07:00:15.000Z",
       "source": "科技新報",
       "category": "科技"
     }
