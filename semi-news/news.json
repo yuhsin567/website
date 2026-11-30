@@ -1,39 +1,39 @@
 {
-  "generated": "2026-11-30T01:47:50.764Z",
+  "generated": "2026-11-30T11:03:13.279Z",
   "count": 5,
   "items": [
     {
-      "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
-      "link": "https://www.ithome.com.tw/news/180875",
-      "isoDate": "2026-11-30T09:11:57.000Z",
+      "title": "New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響",
+      "link": "https://www.ithome.com.tw/news/180889",
+      "isoDate": "2026-11-30T12:11:54.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Embo獲1.1億美元種子輪募資，以世界模型打造通用機器人大腦",
-      "link": "https://www.ithome.com.tw/news/180879",
-      "isoDate": "2026-11-30T09:11:29.000Z",
+      "title": "美國CISA警告GeoServer與Drupal漏洞遭到積極利用",
+      "link": "https://www.ithome.com.tw/news/180891",
+      "isoDate": "2026-11-30T12:11:34.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
-      "link": "https://www.ithome.com.tw/news/180849",
-      "isoDate": "2026-11-30T08:11:00.000Z",
+      "title": "Linux挖礦惡意軟體套件SANSAR可將GPU使用率偽裝為0%，藉此隱藏挖礦活動",
+      "link": "https://www.ithome.com.tw/news/180890",
+      "isoDate": "2026-11-30T12:11:14.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "MITRE評估8類企業IT技術的PQC成熟度，僅2類已正式整合抗量子數位簽章",
-      "link": "https://www.ithome.com.tw/news/180844",
-      "isoDate": "2026-11-30T08:11:00.000Z",
-      "source": "iThome",
+      "title": "傳聯發科擬籌 450 億元聯貸，因應客製化 AI 晶片資金需求",
+      "link": "https://technews.tw/2026/11/30/mediatek-seeks-1-4-billion-loan/",
+      "isoDate": "2026-11-30T10:29:51.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "PyPI新增4種套件來源異常警告，協助辨識Python供應鏈攻擊跡象",
-      "link": "https://www.ithome.com.tw/news/180824",
-      "isoDate": "2026-11-30T08:11:00.000Z",
+      "title": "美國官員證實空軍雲端平臺Cloud One遭駭，可能危及軍事戰術、人員與後勤資料",
+      "link": "https://www.ithome.com.tw/news/180885",
+      "isoDate": "2026-11-30T10:11:58.000Z",
       "source": "iThome",
       "category": "科技"
     }
