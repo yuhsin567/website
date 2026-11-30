@@ -1,40 +1,40 @@
 {
-  "generated": "2026-11-29T19:55:30.025Z",
+  "generated": "2026-11-30T01:47:50.764Z",
   "count": 5,
   "items": [
     {
-      "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
-      "link": "https://www.ithome.com.tw/news/180868",
-      "isoDate": "2026-11-30T01:11:23.000Z",
+      "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+      "link": "https://www.ithome.com.tw/news/180875",
+      "isoDate": "2026-11-30T09:11:57.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
-      "link": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
-      "isoDate": "2026-11-29T10:34:12.000Z",
-      "source": "科技新報",
+      "title": "Embo獲1.1億美元種子輪募資，以世界模型打造通用機器人大腦",
+      "link": "https://www.ithome.com.tw/news/180879",
+      "isoDate": "2026-11-30T09:11:29.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "代謝副產物變救命能源，研究：乳酸成受損心臟關鍵供能來源",
-      "link": "https://technews.tw/2026/11/29/lactic-acid-cardiometabolic-research/",
-      "isoDate": "2026-11-29T08:00:21.000Z",
-      "source": "科技新報",
+      "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+      "link": "https://www.ithome.com.tw/news/180849",
+      "isoDate": "2026-11-30T08:11:00.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "不買地也能保護棲息地，阿拉斯加用「保育地役權」守住北美最大海象聚集地",
-      "link": "https://technews.tw/2026/11/29/200000-walruses-are-forced-ashore-in-alaska-as-sea-ice-melts-now-theres-a-plan-to-protect-them/",
-      "isoDate": "2026-11-29T07:30:08.000Z",
-      "source": "科技新報",
+      "title": "MITRE評估8類企業IT技術的PQC成熟度，僅2類已正式整合抗量子數位簽章",
+      "link": "https://www.ithome.com.tw/news/180844",
+      "isoDate": "2026-11-30T08:11:00.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "零售業者資安亮紅燈，萬家福網購系統、舊版全聯 App 遭駭",
-      "link": "https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/",
-      "isoDate": "2026-11-29T07:29:20.000Z",
-      "source": "科技新報",
+      "title": "PyPI新增4種套件來源異常警告，協助辨識Python供應鏈攻擊跡象",
+      "link": "https://www.ithome.com.tw/news/180824",
+      "isoDate": "2026-11-30T08:11:00.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
