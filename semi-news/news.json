@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-01T01:02:44.047Z",
+  "generated": "2026-12-01T18:36:58.068Z",
   "count": 5,
   "items": [
     {
-      "title": "21名國際密碼學專家成立獨立審查小組CIRG，協助因應密碼學機制遭破解的風險",
-      "link": "https://www.ithome.com.tw/news/180897",
-      "isoDate": "2026-12-01T08:12:00.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "工具整合不易、資安事件偵測不彰成為企業運用威脅情資的主要挑戰",
-      "link": "https://www.ithome.com.tw/news/180892",
-      "isoDate": "2026-12-01T08:12:00.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "柏克萊研究揭AI降低網路犯罪門檻，助長身分冒用與大規模詐騙",
-      "link": "https://www.ithome.com.tw/news/180867",
-      "isoDate": "2026-12-01T08:12:00.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Bloom Energy 喜獲 SpaceX 青睞＋瑞銀喊買  股價飆",
-      "link": "https://technews.tw/2026/12/01/bloom-energy-stock-soars-spacex-could-be-its-next-big-customer/",
-      "isoDate": "2026-12-01T01:00:15.000Z",
+      "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
+      "link": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
+      "isoDate": "2026-12-01T12:54:07.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "快充速度大戰背後，是資本大對決",
-      "link": "https://technews.tw/2026/12/01/charging-speed-war-and-capital-war/",
-      "isoDate": "2026-12-01T01:00:08.000Z",
-      "source": "科技新報",
+      "title": "新紡委外電商平臺發生資安事件，部分會員個資及交易記錄遭異常存取",
+      "link": "https://www.ithome.com.tw/news/180916",
+      "isoDate": "2026-12-01T12:12:46.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "雲端服務平臺pCloud密碼管理器遭網路攻擊，部分使用者電子郵件地址外洩並出現異常登入",
+      "link": "https://www.ithome.com.tw/news/180914",
+      "isoDate": "2026-12-01T12:12:44.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "新光人壽電子保單下載系統遭未經授權存取",
+      "link": "https://www.ithome.com.tw/news/180917",
+      "isoDate": "2026-12-01T12:12:19.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "美國CISA警告Rejetto HFS、TYPO3 CMS漏洞遭積極利用",
+      "link": "https://www.ithome.com.tw/news/180918",
+      "isoDate": "2026-12-01T12:12:08.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
