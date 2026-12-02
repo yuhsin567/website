@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-01T18:36:58.068Z",
+  "generated": "2026-12-02T15:25:47.215Z",
   "count": 5,
   "items": [
     {
-      "title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
-      "link": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
-      "isoDate": "2026-12-01T12:54:07.000Z",
+      "title": "當 Apple Intelligence 遇上輔助使用，AI 如何協助身心障礙父母育兒？",
+      "link": "https://technews.tw/2026/12/02/2026-apple-idpd/",
+      "isoDate": "2026-12-02T14:00:20.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "新紡委外電商平臺發生資安事件，部分會員個資及交易記錄遭異常存取",
-      "link": "https://www.ithome.com.tw/news/180916",
-      "isoDate": "2026-12-01T12:12:46.000Z",
+      "title": "RubyGems.org修補重大漏洞，防範具套件發布API金鑰者藉此觸發遠端程式碼執行",
+      "link": "https://www.ithome.com.tw/news/180950",
+      "isoDate": "2026-12-02T12:12:54.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "雲端服務平臺pCloud密碼管理器遭網路攻擊，部分使用者電子郵件地址外洩並出現異常登入",
-      "link": "https://www.ithome.com.tw/news/180914",
-      "isoDate": "2026-12-01T12:12:44.000Z",
+      "title": "研究人員揭露實體外接裝置漏洞USB2Shell，影響近3年的Linux版本",
+      "link": "https://www.ithome.com.tw/news/180949",
+      "isoDate": "2026-12-02T12:12:03.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "新光人壽電子保單下載系統遭未經授權存取",
-      "link": "https://www.ithome.com.tw/news/180917",
-      "isoDate": "2026-12-01T12:12:19.000Z",
+      "title": "CISA警告駭客利用AI代理工具攻擊美國政府機關",
+      "link": "https://www.ithome.com.tw/news/180946",
+      "isoDate": "2026-12-02T11:12:59.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "美國CISA警告Rejetto HFS、TYPO3 CMS漏洞遭積極利用",
-      "link": "https://www.ithome.com.tw/news/180918",
-      "isoDate": "2026-12-01T12:12:08.000Z",
+      "title": "Erlang/OTP TLS重大漏洞可偽冒伺服器，攻擊者可能藉此攔截加密流量",
+      "link": "https://www.ithome.com.tw/news/180945",
+      "isoDate": "2026-12-02T11:12:24.000Z",
       "source": "iThome",
       "category": "科技"
     }
