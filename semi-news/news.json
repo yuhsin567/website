@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-02T15:25:47.215Z",
+  "generated": "2026-12-03T17:49:10.949Z",
   "count": 5,
   "items": [
     {
-      "title": "當 Apple Intelligence 遇上輔助使用，AI 如何協助身心障礙父母育兒？",
-      "link": "https://technews.tw/2026/12/02/2026-apple-idpd/",
-      "isoDate": "2026-12-02T14:00:20.000Z",
+      "title": "澳洲男子淘出了重「金」，鑑定後竟是更稀有的 46 億年隕石",
+      "link": "https://technews.tw/2026/12/03/australian-man-finds-heavy-gold-identified-as-rarer-4-6-billion-year-old-meteorite/",
+      "isoDate": "2026-12-03T14:06:03.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "RubyGems.org修補重大漏洞，防範具套件發布API金鑰者藉此觸發遠端程式碼執行",
-      "link": "https://www.ithome.com.tw/news/180950",
-      "isoDate": "2026-12-02T12:12:54.000Z",
+      "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
+      "link": "https://finance.technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
+      "isoDate": "2026-12-03T12:15:57.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "Docker沙箱存在漏洞，攻擊者可利用惡意AI代理套件更新竊取開發者API憑證",
+      "link": "https://www.ithome.com.tw/news/180992",
+      "isoDate": "2026-12-03T12:12:38.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "研究人員揭露實體外接裝置漏洞USB2Shell，影響近3年的Linux版本",
-      "link": "https://www.ithome.com.tw/news/180949",
-      "isoDate": "2026-12-02T12:12:03.000Z",
+      "title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
+      "link": "https://www.ithome.com.tw/news/180989",
+      "isoDate": "2026-12-03T11:12:57.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "CISA警告駭客利用AI代理工具攻擊美國政府機關",
-      "link": "https://www.ithome.com.tw/news/180946",
-      "isoDate": "2026-12-02T11:12:59.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Erlang/OTP TLS重大漏洞可偽冒伺服器，攻擊者可能藉此攔截加密流量",
-      "link": "https://www.ithome.com.tw/news/180945",
-      "isoDate": "2026-12-02T11:12:24.000Z",
+      "title": "鴻海證實資訊系統遭到攻擊，駭客先前聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+      "link": "https://www.ithome.com.tw/news/180986",
+      "isoDate": "2026-12-03T11:12:54.000Z",
       "source": "iThome",
       "category": "科技"
     }
