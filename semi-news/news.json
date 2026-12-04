@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-03T17:49:10.949Z",
+  "generated": "2026-12-04T09:29:17.470Z",
   "count": 5,
   "items": [
     {
-      "title": "澳洲男子淘出了重「金」，鑑定後竟是更稀有的 46 億年隕石",
-      "link": "https://technews.tw/2026/12/03/australian-man-finds-heavy-gold-identified-as-rarer-4-6-billion-year-old-meteorite/",
-      "isoDate": "2026-12-03T14:06:03.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
-      "link": "https://finance.technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
-      "isoDate": "2026-12-03T12:15:57.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "Docker沙箱存在漏洞，攻擊者可利用惡意AI代理套件更新竊取開發者API憑證",
-      "link": "https://www.ithome.com.tw/news/180992",
-      "isoDate": "2026-12-03T12:12:38.000Z",
+      "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+      "link": "https://www.ithome.com.tw/news/181018",
+      "isoDate": "2026-12-04T12:12:50.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
-      "link": "https://www.ithome.com.tw/news/180989",
-      "isoDate": "2026-12-03T11:12:57.000Z",
+      "title": "OpenVPN發布2.7.10版，修補3個可能導致拒絕服務與權限提升的漏洞",
+      "link": "https://www.ithome.com.tw/news/181020",
+      "isoDate": "2026-12-04T12:12:48.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "鴻海證實資訊系統遭到攻擊，駭客先前聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
-      "link": "https://www.ithome.com.tw/news/180986",
-      "isoDate": "2026-12-03T11:12:54.000Z",
+      "title": "GitHub公測SHA-256儲存庫，Git 3.0計畫更換預設雜湊演算法",
+      "link": "https://www.ithome.com.tw/news/181015",
+      "isoDate": "2026-12-04T12:12:47.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
+      "link": "https://www.ithome.com.tw/news/181019",
+      "isoDate": "2026-12-04T12:12:14.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
+      "link": "https://www.ithome.com.tw/news/181021",
+      "isoDate": "2026-12-04T12:12:02.000Z",
       "source": "iThome",
       "category": "科技"
     }
