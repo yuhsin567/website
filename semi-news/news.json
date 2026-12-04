@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-04T09:29:17.470Z",
+  "generated": "2026-12-04T18:42:43.760Z",
   "count": 5,
   "items": [
+    {
+      "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
+      "link": "https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/",
+      "isoDate": "2026-12-04T16:00:52.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "華邦電 11 月營收突破 300 億元大關創新高，前 11 個月年增超過 200%",
+      "link": "https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/",
+      "isoDate": "2026-12-04T13:40:29.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
+      "link": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
+      "isoDate": "2026-12-04T13:20:20.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
       "link": "https://www.ithome.com.tw/news/181018",
@@ -13,27 +34,6 @@
       "title": "OpenVPN發布2.7.10版，修補3個可能導致拒絕服務與權限提升的漏洞",
       "link": "https://www.ithome.com.tw/news/181020",
       "isoDate": "2026-12-04T12:12:48.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "GitHub公測SHA-256儲存庫，Git 3.0計畫更換預設雜湊演算法",
-      "link": "https://www.ithome.com.tw/news/181015",
-      "isoDate": "2026-12-04T12:12:47.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
-      "link": "https://www.ithome.com.tw/news/181019",
-      "isoDate": "2026-12-04T12:12:14.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
-      "link": "https://www.ithome.com.tw/news/181021",
-      "isoDate": "2026-12-04T12:12:02.000Z",
       "source": "iThome",
       "category": "科技"
     }
