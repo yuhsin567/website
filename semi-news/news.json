@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-05T19:04:45.567Z",
+  "generated": "2026-12-06T01:28:33.794Z",
   "count": 5,
   "items": [
+    {
+      "title": "美國封鎖境外算力！AI 新雲風暴來襲，台廠供應鏈如何接招？",
+      "link": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/",
+      "isoDate": "2026-12-06T01:00:06.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "長輩突然變憂鬱要注意！新研究揭密：阿茲海默症相關蛋白恐在「失智前」就先影響情緒",
+      "link": "https://technews.tw/2026/12/06/depression-may-be-an-early-warning-sign-of-alzheimers-disease/",
+      "isoDate": "2026-12-06T00:30:53.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "營收創次高、股價卻腰斬！聯電 2026 雲霄飛車背後，為何市場對 2027 轉型仍存疑慮？",
+      "link": "https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/",
+      "isoDate": "2026-12-06T00:00:05.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "ALMA 捕捉恆星最後一次「心跳」，紅巨星告別前留下巨大氣體環",
       "link": "https://technews.tw/2026/12/06/thermal-pulses-before-a-star-death/",
@@ -13,27 +34,6 @@
       "title": "打一針效果持續數週，美國團隊開發退化性關節炎新型水凝膠",
       "link": "https://technews.tw/2026/12/06/a-single-injection-could-lubricate-joints-and-fight-osteoarthritis-for-weeks/",
       "isoDate": "2026-12-05T16:00:18.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "愛普*11月營收月減11.2%",
-      "link": "https://finance.technews.tw/2026/12/05/ap-memory-6531-202611-financial-report/",
-      "isoDate": "2026-12-05T14:40:03.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
-      "link": "https://www.ithome.com.tw/news/181049",
-      "isoDate": "2026-12-05T11:12:01.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "MIT 開發高彈性暗物質模擬工具，跨尺度驗證粒子碰撞假說、探索宇宙 85% 未知物質",
-      "link": "https://technews.tw/2026/12/05/mit-elastic-simulation-dark-matter-fingerprints/",
-      "isoDate": "2026-12-05T09:00:21.000Z",
       "source": "科技新報",
       "category": "科技"
     }
