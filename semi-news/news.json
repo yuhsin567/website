@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-06T09:53:25.270Z",
+  "generated": "2026-12-06T18:31:22.790Z",
   "count": 5,
   "items": [
+    {
+      "title": "火星隕石首度發現石榴石，比罌粟籽還小的碎片藏著紅色星球的地質謎團",
+      "link": "https://technews.tw/2026/12/07/scientists-find-a-garnet-bearing-clast-in-martian-meteorite/",
+      "isoDate": "2026-12-06T16:00:46.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+      "link": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+      "isoDate": "2026-12-06T16:00:00.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+      "link": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
+      "isoDate": "2026-12-06T10:53:58.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
       "link": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
@@ -13,27 +34,6 @@
       "title": "華盛頓下令研發「間諜專用隱形墨水」，一瓶神祕藥水如何助攻美國獨立戰爭？",
       "link": "https://technews.tw/2026/12/06/how-invisible-ink-helped-the-american-revolution/",
       "isoDate": "2026-12-06T08:30:14.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
-      "link": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
-      "isoDate": "2026-12-06T08:00:35.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "滑手機停不下來？史丹佛精神科醫師：真正讓人上癮的是「掌控感」",
-      "link": "https://technews.tw/2026/12/06/addiction-to-a-sense-of-control-makes-it-harder-to-put-down-phones/",
-      "isoDate": "2026-12-06T07:30:43.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
-      "link": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
-      "isoDate": "2026-12-06T07:00:33.000Z",
       "source": "科技新報",
       "category": "科技"
     }
