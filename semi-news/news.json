@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-08T09:50:26.917Z",
+  "generated": "2026-12-08T21:44:37.759Z",
   "count": 5,
   "items": [
+    {
+      "title": "Uber、Uber Eats 攜手華航拚會員經濟，雙平台營運考驗待解",
+      "link": "https://technews.tw/2026/12/08/uber-and-china-airlines/",
+      "isoDate": "2026-12-08T13:54:57.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "OpenSSL發布4.1.1版，修補16個漏洞",
       "link": "https://www.ithome.com.tw/news/181106",
@@ -27,13 +34,6 @@
       "title": "Jira Data Center有332個存在高風險漏洞的執行個體暴露於公開網路",
       "link": "https://www.ithome.com.tw/news/181097",
       "isoDate": "2026-12-08T11:12:41.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本",
-      "link": "https://www.ithome.com.tw/news/181098",
-      "isoDate": "2026-12-08T11:12:39.000Z",
       "source": "iThome",
       "category": "科技"
     }
