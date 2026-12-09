@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-09T06:25:00.810Z",
+  "generated": "2026-12-09T22:01:47.786Z",
   "count": 5,
   "items": [
+    {
+      "title": "【科技早餐】三星砸 145 億美元搶攻 AI 資料中心冷卻市場！台灣無人機出口首破百億",
+      "link": "https://techorange.com/2026/12/10/samsung-ai-cooling-acquisition-taiwan-drone-exports/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-09T21:30:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
+    },
+    {
+      "title": "罕見「局部爆炸」逃過死劫，天文學家發現歷經超新星爆炸仍倖存的白矮星",
+      "link": "https://technews.tw/2026/12/09/miraculously-surviving-supernova/",
+      "isoDate": "2026-12-09T13:44:10.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "Red Hat揭露OpenShift重大權限提升漏洞",
       "link": "https://www.ithome.com.tw/news/181154",
@@ -17,23 +31,9 @@
       "category": "科技"
     },
     {
-      "title": "Adobe修補ColdFusion滿分漏洞",
-      "link": "https://www.ithome.com.tw/news/181143",
-      "isoDate": "2026-12-09T12:12:24.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Nvidia修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞",
-      "link": "https://www.ithome.com.tw/news/181156",
-      "isoDate": "2026-12-09T12:12:19.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Meta公布Muse Ember 1.1降價30%，提供一週免費使用",
-      "link": "https://www.ithome.com.tw/news/181151",
-      "isoDate": "2026-12-09T12:12:11.000Z",
+      "title": "Mozilla發布Firefox 162，修補114個漏洞",
+      "link": "https://www.ithome.com.tw/news/181155",
+      "isoDate": "2026-12-09T12:12:40.000Z",
       "source": "iThome",
       "category": "科技"
     }
