@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-08T21:44:37.759Z",
+  "generated": "2026-12-09T06:25:00.810Z",
   "count": 5,
   "items": [
     {
-      "title": "Uber、Uber Eats 攜手華航拚會員經濟，雙平台營運考驗待解",
-      "link": "https://technews.tw/2026/12/08/uber-and-china-airlines/",
-      "isoDate": "2026-12-08T13:54:57.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "OpenSSL發布4.1.1版，修補16個漏洞",
-      "link": "https://www.ithome.com.tw/news/181106",
-      "isoDate": "2026-12-08T12:12:31.000Z",
+      "title": "Red Hat揭露OpenShift重大權限提升漏洞",
+      "link": "https://www.ithome.com.tw/news/181154",
+      "isoDate": "2026-12-09T12:12:57.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料",
-      "link": "https://www.ithome.com.tw/news/181104",
-      "isoDate": "2026-12-08T12:12:24.000Z",
+      "title": "歐盟首次指定雲端服務守門人，AWS與Azure須在半年內符合數位市場法",
+      "link": "https://www.ithome.com.tw/news/181150",
+      "isoDate": "2026-12-09T12:12:45.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "HashiCorp軟體簽章與發布憑證疑遭竊，官方籲暫停自動升級",
-      "link": "https://www.ithome.com.tw/news/181099",
-      "isoDate": "2026-12-08T12:12:19.000Z",
+      "title": "Adobe修補ColdFusion滿分漏洞",
+      "link": "https://www.ithome.com.tw/news/181143",
+      "isoDate": "2026-12-09T12:12:24.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Jira Data Center有332個存在高風險漏洞的執行個體暴露於公開網路",
-      "link": "https://www.ithome.com.tw/news/181097",
-      "isoDate": "2026-12-08T11:12:41.000Z",
+      "title": "Nvidia修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞",
+      "link": "https://www.ithome.com.tw/news/181156",
+      "isoDate": "2026-12-09T12:12:19.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Meta公布Muse Ember 1.1降價30%，提供一週免費使用",
+      "link": "https://www.ithome.com.tw/news/181151",
+      "isoDate": "2026-12-09T12:12:11.000Z",
       "source": "iThome",
       "category": "科技"
     }
