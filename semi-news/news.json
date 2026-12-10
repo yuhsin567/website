@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-09T22:01:47.786Z",
+  "generated": "2026-12-10T11:03:29.029Z",
   "count": 5,
   "items": [
     {
-      "title": "【科技早餐】三星砸 145 億美元搶攻 AI 資料中心冷卻市場！台灣無人機出口首破百億",
-      "link": "https://techorange.com/2026/12/10/samsung-ai-cooling-acquisition-taiwan-drone-exports/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "isoDate": "2026-12-09T21:30:00.000Z",
-      "source": "科技報橘",
-      "category": "產業"
-    },
-    {
-      "title": "罕見「局部爆炸」逃過死劫，天文學家發現歷經超新星爆炸仍倖存的白矮星",
-      "link": "https://technews.tw/2026/12/09/miraculously-surviving-supernova/",
-      "isoDate": "2026-12-09T13:44:10.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "Red Hat揭露OpenShift重大權限提升漏洞",
-      "link": "https://www.ithome.com.tw/news/181154",
-      "isoDate": "2026-12-09T12:12:57.000Z",
+      "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
+      "link": "https://www.ithome.com.tw/news/181199",
+      "isoDate": "2026-12-10T12:12:54.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "歐盟首次指定雲端服務守門人，AWS與Azure須在半年內符合數位市場法",
-      "link": "https://www.ithome.com.tw/news/181150",
-      "isoDate": "2026-12-09T12:12:45.000Z",
+      "title": "CrowdStrike示警NemesIIS漏洞利用肆虐全球，駭客藉此竊取ASP.NET機器金鑰",
+      "link": "https://www.ithome.com.tw/news/181195",
+      "isoDate": "2026-12-10T12:12:39.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Mozilla發布Firefox 162，修補114個漏洞",
-      "link": "https://www.ithome.com.tw/news/181155",
-      "isoDate": "2026-12-09T12:12:40.000Z",
+      "title": "OpenAI揭露AI推論耗電量，單次請求平均耗電可讓電視運作逾2分鐘",
+      "link": "https://www.ithome.com.tw/news/181193",
+      "isoDate": "2026-12-10T12:12:32.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Niantic Spatial推出空間智慧模型Vega，加速真實世界3D重建",
+      "link": "https://www.ithome.com.tw/news/181198",
+      "isoDate": "2026-12-10T12:12:27.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger",
+      "link": "https://www.ithome.com.tw/news/181196",
+      "isoDate": "2026-12-10T12:12:25.000Z",
       "source": "iThome",
       "category": "科技"
     }
