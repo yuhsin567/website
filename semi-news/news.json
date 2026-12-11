@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-11T05:17:19.907Z",
+  "generated": "2026-12-11T22:52:21.973Z",
   "count": 5,
   "items": [
+    {
+      "title": "日全食聯合觀測發現聲波可能協助加熱太陽風，為 50 年謎團提出解釋",
+      "link": "https://technews.tw/2026/12/12/astronomers-may-have-finally-solved-a-50-year-old-mystery-of-the-sun/",
+      "isoDate": "2026-12-11T16:00:57.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "天問二號完成小行星採樣，中國成全球第三個在太空採集小行星樣本的國家",
+      "link": "https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/",
+      "isoDate": "2026-12-11T16:00:14.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "挑戰Meta，Google與三星合作的新智慧眼鏡正式開賣",
       "link": "https://www.ithome.com.tw/news/181230",
@@ -10,30 +24,16 @@
       "category": "科技"
     },
     {
+      "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
+      "link": "https://www.ithome.com.tw/news/181231",
+      "isoDate": "2026-12-11T12:12:08.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
       "title": "讓AI算力跟著電力走，日本NTT DOCOMO BUSINESS攜手Emerald AI探索算力與供電的平衡",
       "link": "https://www.ithome.com.tw/news/181228",
       "isoDate": "2026-12-11T11:12:54.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Fortinet網路管理平臺重大漏洞被用於實際攻擊",
-      "link": "https://www.ithome.com.tw/news/181225",
-      "isoDate": "2026-12-11T11:12:17.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "F5修補已遭利用的BIG-IP APM重大漏洞",
-      "link": "https://www.ithome.com.tw/news/181227",
-      "isoDate": "2026-12-11T11:12:09.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "從員工電腦到晶圓廠機臺，台積電用「資安十管」守住四條攻擊路徑",
-      "link": "https://www.ithome.com.tw/news/181224",
-      "isoDate": "2026-12-11T11:12:04.000Z",
       "source": "iThome",
       "category": "科技"
     }
