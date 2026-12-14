@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-13T20:54:31.695Z",
+  "generated": "2026-12-14T09:20:29.853Z",
   "count": 5,
   "items": [
     {
-      "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-      "link": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
-      "isoDate": "2026-12-13T14:45:52.000Z",
-      "source": "科技新報",
+      "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
+      "link": "https://www.ithome.com.tw/news/181278",
+      "isoDate": "2026-12-14T12:12:41.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "OpenAI 發表 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
-      "link": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
-      "isoDate": "2026-12-13T09:13:41.000Z",
-      "source": "科技新報",
+      "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
+      "link": "https://www.ithome.com.tw/news/181277",
+      "isoDate": "2026-12-14T12:12:05.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "冰水浴消痠痛卻恐拖累增肌？研究：感覺恢復快不等於訓練效果好",
-      "link": "https://technews.tw/2026/12/13/ice-bath-effects/",
-      "isoDate": "2026-12-13T08:30:42.000Z",
-      "source": "科技新報",
+      "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
+      "link": "https://www.ithome.com.tw/news/181276",
+      "isoDate": "2026-12-14T11:12:49.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
-      "link": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
-      "isoDate": "2026-12-13T07:30:48.000Z",
-      "source": "科技新報",
+      "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響",
+      "link": "https://www.ithome.com.tw/news/181275",
+      "isoDate": "2026-12-14T11:12:40.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "三星將召開全球戰略會議，布局 2027 年新成長動能",
-      "link": "https://finance.technews.tw/2026/12/13/samsung-electronics-2/",
-      "isoDate": "2026-12-13T07:30:32.000Z",
-      "source": "科技新報",
+      "title": "前端建置工具Vite重大漏洞遭積極利用",
+      "link": "https://www.ithome.com.tw/news/181273",
+      "isoDate": "2026-12-14T11:12:37.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
