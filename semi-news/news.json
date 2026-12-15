@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-14T09:20:29.853Z",
+  "generated": "2026-12-15T07:19:15.376Z",
   "count": 5,
   "items": [
     {
-      "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
-      "link": "https://www.ithome.com.tw/news/181278",
-      "isoDate": "2026-12-14T12:12:41.000Z",
+      "title": "Anthropic開放用戶以Claude自製手機主畫面小工具",
+      "link": "https://www.ithome.com.tw/news/181321",
+      "isoDate": "2026-12-15T12:12:48.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "臺灣政府取得4大先進AI模型，資安院已找出2,174個嚴重及高風險漏洞，明年1月起全面推動政府及關鍵CI原始碼漏洞挖掘",
-      "link": "https://www.ithome.com.tw/news/181277",
-      "isoDate": "2026-12-14T12:12:05.000Z",
+      "title": "使用中文的駭客組織以AI代理人竊密、掠財，臺灣遭鎖定組織全球最多",
+      "link": "https://www.ithome.com.tw/news/181319",
+      "isoDate": "2026-12-15T12:12:38.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
-      "link": "https://www.ithome.com.tw/news/181276",
-      "isoDate": "2026-12-14T11:12:49.000Z",
+      "title": "AWS CodeBuild新增Lambda MicroVM，支援Docker建置與8小時任務",
+      "link": "https://www.ithome.com.tw/news/181310",
+      "isoDate": "2026-12-15T12:12:21.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "微軟Azure儲存服務故障波及十多項雲端服務，全球多地受影響",
-      "link": "https://www.ithome.com.tw/news/181275",
-      "isoDate": "2026-12-14T11:12:40.000Z",
+      "title": "蠕蟲Shai-Hulud出現變種，鎖定AI程式碼助理而來",
+      "link": "https://www.ithome.com.tw/news/181316",
+      "isoDate": "2026-12-15T12:12:16.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "前端建置工具Vite重大漏洞遭積極利用",
-      "link": "https://www.ithome.com.tw/news/181273",
-      "isoDate": "2026-12-14T11:12:37.000Z",
+      "title": "微軟修復Azure儲存服務大規模故障，主機代理程式異常造成逾11小時中斷",
+      "link": "https://www.ithome.com.tw/news/181315",
+      "isoDate": "2026-12-15T12:12:06.000Z",
       "source": "iThome",
       "category": "科技"
     }
