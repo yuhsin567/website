@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-16T15:04:01.908Z",
+  "generated": "2026-12-16T22:53:13.204Z",
   "count": 5,
   "items": [
+    {
+      "title": "工廠沒有時間陪機器人試錯，和椿打造 250 坪數據採集中心、聯手安格與晶翔",
+      "link": "https://techorange.com/2026/12/17/aurotek-robotics-data-center/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-16T22:00:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
+    },
+    {
+      "title": "【科技早餐】NVIDIA 傳給亞馬遜最長一年晶片付款期！Tesla 輔助駕駛獲歐盟支持",
+      "link": "https://techorange.com/2026/12/17/nvidia-amazon-chip-payment-tesla-eu-approval/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-16T21:30:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
+    },
     {
       "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
       "link": "https://www.ithome.com.tw/news/181374",
@@ -20,20 +34,6 @@
       "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
       "link": "https://www.ithome.com.tw/news/181371",
       "isoDate": "2026-12-16T12:12:05.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "十家企業合資成立控股公司，台灣數位產業瞄準日本、東南亞市場",
-      "link": "https://finance.technews.tw/2026/12/16/moea-smes/",
-      "isoDate": "2026-12-16T11:34:38.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
-      "link": "https://www.ithome.com.tw/news/181369",
-      "isoDate": "2026-12-16T11:12:49.000Z",
       "source": "iThome",
       "category": "科技"
     }
