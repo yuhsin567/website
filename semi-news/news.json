@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-15T07:19:15.376Z",
+  "generated": "2026-12-16T03:28:02.350Z",
   "count": 5,
   "items": [
     {
-      "title": "Anthropic開放用戶以Claude自製手機主畫面小工具",
-      "link": "https://www.ithome.com.tw/news/181321",
-      "isoDate": "2026-12-15T12:12:48.000Z",
+      "title": "Apple發布iOS與iPadOS 27.3版，修補137個漏洞",
+      "link": "https://www.ithome.com.tw/news/181365",
+      "isoDate": "2026-12-16T11:12:34.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "使用中文的駭客組織以AI代理人竊密、掠財，臺灣遭鎖定組織全球最多",
-      "link": "https://www.ithome.com.tw/news/181319",
-      "isoDate": "2026-12-15T12:12:38.000Z",
+      "title": "FBI推出Countershift資安倡議，揭六大防禦策略因應新興網攻威脅",
+      "link": "https://www.ithome.com.tw/news/181359",
+      "isoDate": "2026-12-16T11:12:08.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "AWS CodeBuild新增Lambda MicroVM，支援Docker建置與8小時任務",
-      "link": "https://www.ithome.com.tw/news/181310",
-      "isoDate": "2026-12-15T12:12:21.000Z",
+      "title": "FBI揭自動化網攻的應變與防禦措施，Countershift倡議率先發布兩份指引",
+      "link": "https://www.ithome.com.tw/news/181356",
+      "isoDate": "2026-12-16T11:12:06.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "蠕蟲Shai-Hulud出現變種，鎖定AI程式碼助理而來",
-      "link": "https://www.ithome.com.tw/news/181316",
-      "isoDate": "2026-12-15T12:12:16.000Z",
+      "title": "國泰人壽如何打造可信任的AI新戰力",
+      "link": "https://www.ithome.com.tw/article/181362",
+      "isoDate": "2026-12-16T10:12:48.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "微軟修復Azure儲存服務大規模故障，主機代理程式異常造成逾11小時中斷",
-      "link": "https://www.ithome.com.tw/news/181315",
-      "isoDate": "2026-12-15T12:12:06.000Z",
+      "title": "蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
+      "link": "https://www.ithome.com.tw/news/181361",
+      "isoDate": "2026-12-16T10:12:07.000Z",
       "source": "iThome",
       "category": "科技"
     }
