@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-16T22:53:13.204Z",
+  "generated": "2026-12-17T02:59:53.566Z",
   "count": 5,
   "items": [
     {
-      "title": "工廠沒有時間陪機器人試錯，和椿打造 250 坪數據採集中心、聯手安格與晶翔",
-      "link": "https://techorange.com/2026/12/17/aurotek-robotics-data-center/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "isoDate": "2026-12-16T22:00:00.000Z",
-      "source": "科技報橘",
-      "category": "產業"
-    },
-    {
-      "title": "【科技早餐】NVIDIA 傳給亞馬遜最長一年晶片付款期！Tesla 輔助駕駛獲歐盟支持",
-      "link": "https://techorange.com/2026/12/17/nvidia-amazon-chip-payment-tesla-eu-approval/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "isoDate": "2026-12-16T21:30:00.000Z",
-      "source": "科技報橘",
-      "category": "產業"
-    },
-    {
-      "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
-      "link": "https://www.ithome.com.tw/news/181374",
-      "isoDate": "2026-12-16T12:12:55.000Z",
+      "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
+      "link": "https://www.ithome.com.tw/news/181407",
+      "isoDate": "2026-12-17T10:12:51.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
-      "link": "https://www.ithome.com.tw/news/181373",
-      "isoDate": "2026-12-16T12:12:43.000Z",
+      "title": "Linux核心漏洞遭鎖定，CISA要求美國聯邦機關3天內修補並鑑識",
+      "link": "https://www.ithome.com.tw/news/181413",
+      "isoDate": "2026-12-17T10:12:38.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
-      "link": "https://www.ithome.com.tw/news/181371",
-      "isoDate": "2026-12-16T12:12:05.000Z",
+      "title": "Google涉嫌未經家長同意為兒童啟用Gemini，將支付10億美元與FTC和解",
+      "link": "https://www.ithome.com.tw/news/181409",
+      "isoDate": "2026-12-17T10:12:38.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Google Vids限時開放免費用戶生成最多25支影片至明年1月底",
+      "link": "https://www.ithome.com.tw/news/181414",
+      "isoDate": "2026-12-17T10:12:25.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Meta傳自2027年1月依員工職能實施AI token使用額度控管",
+      "link": "https://www.ithome.com.tw/news/181410",
+      "isoDate": "2026-12-17T10:12:06.000Z",
       "source": "iThome",
       "category": "科技"
     }
