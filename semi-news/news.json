@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-17T09:35:44.200Z",
+  "generated": "2026-12-17T16:16:49.394Z",
   "count": 5,
   "items": [
+    {
+      "title": "威剛斥資 1.72 億元認購撼訊私募股，布局電競與工控市場",
+      "link": "https://finance.technews.tw/2026/12/17/adata-invests-nt172-million-to-subscribe-to-tul-corporations-private-placement-shares/",
+      "isoDate": "2026-12-17T14:30:05.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "錢卓拉 X 射線天文台發現年輕宇宙中最緊密的雙超大質量黑洞，相距僅約 570 光年",
+      "link": "https://technews.tw/2026/12/17/chandra-discovers-closest-pair-of-supermassive-black-holes-on-record/",
+      "isoDate": "2026-12-17T14:00:33.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "美國擴大半導體技術出口管制台灣未獲豁免，經濟部聲明將爭取更便利措施",
+      "link": "https://technews.tw/2026/12/17/taiwan-has-not-been-granted-an-exemption-from-the-u-s-s-expanded-export-controls-on-semiconductor-technology/",
+      "isoDate": "2026-12-17T13:50:52.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
       "link": "https://www.ithome.com.tw/news/181423",
@@ -13,27 +34,6 @@
       "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
       "link": "https://www.ithome.com.tw/news/181421",
       "isoDate": "2026-12-17T12:12:41.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Google發布首款全雙工模型Gemini Live Duplex 1可同步看、聽、講",
-      "link": "https://www.ithome.com.tw/news/181422",
-      "isoDate": "2026-12-17T12:12:38.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "IBM估量子業務10年內年營收潛力達300億美元，將擴大PQC產品與顧問服務",
-      "link": "https://www.ithome.com.tw/news/181424",
-      "isoDate": "2026-12-17T12:12:26.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "德國IT服務商Planet IC遭ARTEX攻擊，波及多個地方政府網站，有市政府逾3週仍仰賴替代網站",
-      "link": "https://www.ithome.com.tw/news/181416",
-      "isoDate": "2026-12-17T12:12:08.000Z",
       "source": "iThome",
       "category": "科技"
     }
