@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-18T00:16:36.643Z",
+  "generated": "2026-12-18T06:13:49.425Z",
   "count": 5,
   "items": [
     {
-      "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
-      "link": "https://www.ithome.com.tw/news/181425",
-      "isoDate": "2026-12-18T08:12:00.000Z",
+      "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
+      "link": "https://www.ithome.com.tw/news/181469",
+      "isoDate": "2026-12-18T12:12:54.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
-      "link": "https://www.ithome.com.tw/news/181405",
-      "isoDate": "2026-12-18T08:12:00.000Z",
+      "title": "美國CISA警告思科、Fortinet、Veeam、SAP等22個漏洞遭積極利用",
+      "link": "https://www.ithome.com.tw/news/181468",
+      "isoDate": "2026-12-18T12:12:22.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
-      "link": "https://www.ithome.com.tw/news/181372",
-      "isoDate": "2026-12-18T08:12:00.000Z",
+      "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
+      "link": "https://www.ithome.com.tw/news/181466",
+      "isoDate": "2026-12-18T11:12:57.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "紅矮星 GJ 725A 系統偵測到罕見低頻電波訊號，來源或為未知巨行星",
-      "link": "https://technews.tw/2026/12/18/coherent-radio-emission-lofar-gj-725a/",
-      "isoDate": "2026-12-18T00:16:16.000Z",
-      "source": "科技新報",
+      "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
+      "link": "https://www.ithome.com.tw/news/181464",
+      "isoDate": "2026-12-18T11:12:49.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "AI 代理出錯誰負責？都是執行長卻看法分歧",
-      "link": "https://finance.technews.tw/2026/12/18/who-is-accountable-when-ai-writes-code-for-a-regulated-device/",
-      "isoDate": "2026-12-18T00:10:04.000Z",
-      "source": "科技新報",
+      "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+      "link": "https://www.ithome.com.tw/news/181465",
+      "isoDate": "2026-12-18T11:12:38.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
