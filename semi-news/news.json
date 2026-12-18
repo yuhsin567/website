@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-17T20:56:41.856Z",
+  "generated": "2026-12-18T00:16:36.643Z",
   "count": 5,
   "items": [
     {
-      "title": "威剛斥資 1.72 億元認購撼訊私募股，布局電競與工控市場",
-      "link": "https://finance.technews.tw/2026/12/17/adata-invests-nt172-million-to-subscribe-to-tul-corporations-private-placement-shares/",
-      "isoDate": "2026-12-17T14:30:05.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "錢卓拉 X 射線天文台發現年輕宇宙中最緊密的雙超大質量黑洞，相距僅約 570 光年",
-      "link": "https://technews.tw/2026/12/17/chandra-discovers-closest-pair-of-supermassive-black-holes-on-record/",
-      "isoDate": "2026-12-17T14:00:33.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "美國擴大半導體技術出口管制台灣未獲豁免，經濟部聲明將爭取更便利措施",
-      "link": "https://technews.tw/2026/12/17/taiwan-has-not-been-granted-an-exemption-from-the-u-s-s-expanded-export-controls-on-semiconductor-technology/",
-      "isoDate": "2026-12-17T13:50:52.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
-      "link": "https://www.ithome.com.tw/news/181423",
-      "isoDate": "2026-12-17T12:12:48.000Z",
+      "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
+      "link": "https://www.ithome.com.tw/news/181425",
+      "isoDate": "2026-12-18T08:12:00.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
-      "link": "https://www.ithome.com.tw/news/181421",
-      "isoDate": "2026-12-17T12:12:41.000Z",
+      "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
+      "link": "https://www.ithome.com.tw/news/181405",
+      "isoDate": "2026-12-18T08:12:00.000Z",
       "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
+      "link": "https://www.ithome.com.tw/news/181372",
+      "isoDate": "2026-12-18T08:12:00.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "紅矮星 GJ 725A 系統偵測到罕見低頻電波訊號，來源或為未知巨行星",
+      "link": "https://technews.tw/2026/12/18/coherent-radio-emission-lofar-gj-725a/",
+      "isoDate": "2026-12-18T00:16:16.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "AI 代理出錯誰負責？都是執行長卻看法分歧",
+      "link": "https://finance.technews.tw/2026/12/18/who-is-accountable-when-ai-writes-code-for-a-regulated-device/",
+      "isoDate": "2026-12-18T00:10:04.000Z",
+      "source": "科技新報",
       "category": "科技"
     }
   ]
