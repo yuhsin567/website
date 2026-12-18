@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-18T13:38:43.077Z",
+  "generated": "2026-12-18T18:38:23.983Z",
   "count": 5,
   "items": [
+    {
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+      "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
+      "isoDate": "2026-12-18T16:00:59.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "最年輕「死亡」星系仍藏大量氣體，恆星停產之謎加深",
+      "link": "https://technews.tw/2026/12/19/massive-gas-reserves-persist-around-a-dead-galaxy/",
+      "isoDate": "2026-12-18T16:00:25.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "天王星與海王星磁極恐在數十年內劇烈漂移，電腦模擬揭冰巨星異常磁場之謎",
+      "link": "https://technews.tw/2026/12/19/uranus-neptune-magnetic-poles-drift-decades/",
+      "isoDate": "2026-12-18T16:00:05.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
       "link": "https://www.ithome.com.tw/news/181469",
@@ -13,27 +34,6 @@
       "title": "美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品",
       "link": "https://www.ithome.com.tw/news/181468",
       "isoDate": "2026-12-18T12:12:22.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
-      "link": "https://www.ithome.com.tw/news/181466",
-      "isoDate": "2026-12-18T11:12:57.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
-      "link": "https://www.ithome.com.tw/news/181464",
-      "isoDate": "2026-12-18T11:12:49.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
-      "link": "https://www.ithome.com.tw/news/181465",
-      "isoDate": "2026-12-18T11:12:38.000Z",
       "source": "iThome",
       "category": "科技"
     }
