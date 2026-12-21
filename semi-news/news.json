@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-21T06:52:19.141Z",
+  "generated": "2026-12-21T16:37:45.425Z",
   "count": 5,
   "items": [
+    {
+      "title": "NASA 影像揭露火星冰層上的近乎完美圓洞",
+      "link": "https://technews.tw/2026/12/21/a-perfect-crater-on-mars/",
+      "isoDate": "2026-12-21T14:00:42.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
       "link": "https://www.ithome.com.tw/news/181502",
@@ -17,7 +24,7 @@
       "category": "科技"
     },
     {
-      "title": "Acronis修補cPanel與WHM備份外掛程式兩個已遭實際利用的權限提升漏洞",
+      "title": "Acronis的cPanel與WHM備份外掛程式存在6個漏洞，其中兩個已遭實際利用",
       "link": "https://www.ithome.com.tw/news/181504",
       "isoDate": "2026-12-21T12:12:11.000Z",
       "source": "iThome",
@@ -27,13 +34,6 @@
       "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
       "link": "https://www.ithome.com.tw/news/181505",
       "isoDate": "2026-12-21T12:12:10.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
-      "link": "https://www.ithome.com.tw/news/181501",
-      "isoDate": "2026-12-21T11:12:57.000Z",
       "source": "iThome",
       "category": "科技"
     }
