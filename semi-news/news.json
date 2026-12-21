@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-21T16:37:45.425Z",
+  "generated": "2026-12-21T23:27:06.032Z",
   "count": 5,
   "items": [
+    {
+      "title": "UCLA 研發室溫類雷射二硫化鉬薄膜，低成本大面積製造助攻光子運算晶片",
+      "link": "https://technews.tw/2026/12/22/tiny-lasers-could-make-future-computers-faster-and-more-energy-efficient/",
+      "isoDate": "2026-12-21T23:20:00.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "Excel 變遊戲機，瑪利歐賽車等 24 款遊戲搬進試算表",
+      "link": "https://technews.tw/2026/12/22/developer-brings-mario-kart-into-a-spreadsheet/",
+      "isoDate": "2026-12-21T23:10:56.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "從 AI 試妝到社群回覆率翻倍，e.l.f. Beauty 如何拓展美妝品牌的顧客接觸管道？",
+      "link": "https://techorange.com/2026/12/22/e-l-f-beauty-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-21T22:00:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
+    },
+    {
+      "title": "【科技早餐】12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元",
+      "link": "https://techorange.com/2026/12/22/ai-supply-chain-cash-flow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-21T21:30:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
+    },
     {
       "title": "NASA 影像揭露火星冰層上的近乎完美圓洞",
       "link": "https://technews.tw/2026/12/21/a-perfect-crater-on-mars/",
       "isoDate": "2026-12-21T14:00:42.000Z",
       "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
-      "link": "https://www.ithome.com.tw/news/181502",
-      "isoDate": "2026-12-21T12:12:28.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半",
-      "link": "https://www.ithome.com.tw/news/181494",
-      "isoDate": "2026-12-21T12:12:16.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Acronis的cPanel與WHM備份外掛程式存在6個漏洞，其中兩個已遭實際利用",
-      "link": "https://www.ithome.com.tw/news/181504",
-      "isoDate": "2026-12-21T12:12:11.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
-      "link": "https://www.ithome.com.tw/news/181505",
-      "isoDate": "2026-12-21T12:12:10.000Z",
-      "source": "iThome",
       "category": "科技"
     }
   ]
