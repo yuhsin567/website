@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-21T00:11:16.000Z",
+  "generated": "2026-12-21T06:52:19.141Z",
   "count": 5,
   "items": [
     {
-      "title": "麥基爾團隊打造「細菌活體電腦」，顛覆晶片架構開啟生物運算新可能",
-      "link": "https://technews.tw/2026/12/21/mcgill-university-living-computer-bacteria-replaces-silicon-chips/",
-      "isoDate": "2026-12-21T00:10:53.000Z",
-      "source": "科技新報",
+      "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
+      "link": "https://www.ithome.com.tw/news/181502",
+      "isoDate": "2026-12-21T12:12:28.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "盤點 2026 年最令人驚豔與失望的科技產品",
-      "link": "https://technews.tw/2026/12/21/2026-best-worst-tech-products/",
-      "isoDate": "2026-12-21T00:00:50.000Z",
-      "source": "科技新報",
+      "title": "Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半",
+      "link": "https://www.ithome.com.tw/news/181494",
+      "isoDate": "2026-12-21T12:12:16.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
-      "link": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
-      "isoDate": "2026-12-20T23:50:52.000Z",
-      "source": "科技新報",
+      "title": "Acronis修補cPanel與WHM備份外掛程式兩個已遭實際利用的權限提升漏洞",
+      "link": "https://www.ithome.com.tw/news/181504",
+      "isoDate": "2026-12-21T12:12:11.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
-      "link": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
-      "isoDate": "2026-12-20T23:40:43.000Z",
-      "source": "科技新報",
+      "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+      "link": "https://www.ithome.com.tw/news/181505",
+      "isoDate": "2026-12-21T12:12:10.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "華立聯手華宏砸 8.8 億元入主錦德，拿下台灣七成標準氣體市占、補齊半導體配氣拼圖",
-      "link": "https://finance.technews.tw/2026/12/21/wah-lee-and-wah-hong-join-forces-to-acquire-jd-gas/",
-      "isoDate": "2026-12-20T23:30:52.000Z",
-      "source": "科技新報",
+      "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
+      "link": "https://www.ithome.com.tw/news/181501",
+      "isoDate": "2026-12-21T11:12:57.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
