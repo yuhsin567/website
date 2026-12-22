@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T05:34:43.753Z",
+  "generated": "2026-12-22T13:29:19.271Z",
   "count": 5,
   "items": [
     {
@@ -17,7 +17,7 @@
       "category": "科技"
     },
     {
-      "title": "Broadcom修補VMware平臺13個漏洞，包含涉及攻擊者可能突破虛擬機器隔離的重大漏洞",
+      "title": "Broadcom修補VMware平臺13個漏洞，涉及可能讓攻擊者突破虛擬機器隔離的重大漏洞",
       "link": "https://www.ithome.com.tw/news/181551",
       "isoDate": "2026-12-22T12:12:35.000Z",
       "source": "iThome",
@@ -31,7 +31,7 @@
       "category": "科技"
     },
     {
-      "title": "雀巢證實遭駭，外洩資料可能涉及逾百萬個帳號",
+      "title": "雀巢證實遭駭，外洩資料可能包含逾百萬組電子郵件地址",
       "link": "https://www.ithome.com.tw/news/181556",
       "isoDate": "2026-12-22T12:12:22.000Z",
       "source": "iThome",
