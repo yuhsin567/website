@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-23T01:01:23.400Z",
+  "generated": "2026-12-23T08:19:28.865Z",
   "count": 5,
   "items": [
     {
-      "title": "資料安全業者Cyera再募資10億美元，估值達200億美元",
-      "link": "https://www.ithome.com.tw/news/181541",
-      "isoDate": "2026-12-23T08:12:00.000Z",
+      "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+      "link": "https://www.ithome.com.tw/news/181610",
+      "isoDate": "2026-12-23T12:12:54.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "OWASP建議立即淘汰P-256，更新TLS、JWT及Passkey安全開發指引",
-      "link": "https://www.ithome.com.tw/news/181515",
-      "isoDate": "2026-12-23T08:12:00.000Z",
+      "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+      "link": "https://www.ithome.com.tw/news/181611",
+      "isoDate": "2026-12-23T12:12:37.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型",
-      "link": "https://www.ithome.com.tw/news/181488",
-      "isoDate": "2026-12-23T08:12:00.000Z",
+      "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
+      "link": "https://www.ithome.com.tw/news/181612",
+      "isoDate": "2026-12-23T12:12:23.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "美國出口管制再升級！中國半導體協會提「三大訴求」，喊話政府反制",
-      "link": "https://technews.tw/2026/12/23/us-china-chip-and-match-act/",
-      "isoDate": "2026-12-23T01:00:57.000Z",
-      "source": "科技新報",
+      "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
+      "link": "https://www.ithome.com.tw/news/181606",
+      "isoDate": "2026-12-23T12:12:18.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "AI 會寫歌卻聽不懂現場音樂：四款模型抓拍子，三款準確率不到二成",
-      "link": "https://technews.tw/2026/12/23/ai-can-create-a-song-in-seconds-but-its-abysmal-at-actually-listening-to-music/",
-      "isoDate": "2026-12-23T00:45:46.000Z",
-      "source": "科技新報",
+      "title": "Vals AI利用大型語言模型直接設計小型模型，省略傳統訓練程序",
+      "link": "https://www.ithome.com.tw/news/181607",
+      "isoDate": "2026-12-23T12:12:15.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
