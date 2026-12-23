@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-23T16:17:23.901Z",
+  "generated": "2026-12-23T21:49:33.617Z",
   "count": 5,
   "items": [
+    {
+      "title": "【科技早餐】英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾！鴻海攜川崎重工在台布局 AI 機器人",
+      "link": "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-23T21:30:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
+    },
     {
       "title": "火星「乳酪地形」驚現神祕圓洞，科學家揭開極地冰層塌陷之謎",
       "link": "https://technews.tw/2026/12/23/nasa-images-reveal-perfect-circular-hole-mars-ice/",
@@ -27,13 +34,6 @@
       "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
       "link": "https://www.ithome.com.tw/news/181612",
       "isoDate": "2026-12-23T12:12:23.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
-      "link": "https://www.ithome.com.tw/news/181606",
-      "isoDate": "2026-12-23T12:12:18.000Z",
       "source": "iThome",
       "category": "科技"
     }
