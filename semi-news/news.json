@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-22T20:12:23.054Z",
+  "generated": "2026-12-23T01:01:23.400Z",
   "count": 5,
   "items": [
     {
-      "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
-      "link": "https://www.ithome.com.tw/news/181555",
-      "isoDate": "2026-12-22T12:12:56.000Z",
+      "title": "資料安全業者Cyera再募資10億美元，估值達200億美元",
+      "link": "https://www.ithome.com.tw/news/181541",
+      "isoDate": "2026-12-23T08:12:00.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "微軟提供引導學習的Copilot Study and Learn代理人",
-      "link": "https://www.ithome.com.tw/news/181557",
-      "isoDate": "2026-12-22T12:12:43.000Z",
+      "title": "OWASP建議立即淘汰P-256，更新TLS、JWT及Passkey安全開發指引",
+      "link": "https://www.ithome.com.tw/news/181515",
+      "isoDate": "2026-12-23T08:12:00.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Broadcom修補VMware平臺13個漏洞，涉及可能讓攻擊者突破虛擬機器隔離的重大漏洞",
-      "link": "https://www.ithome.com.tw/news/181551",
-      "isoDate": "2026-12-22T12:12:35.000Z",
+      "title": "AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型",
+      "link": "https://www.ithome.com.tw/news/181488",
+      "isoDate": "2026-12-23T08:12:00.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "蘋果發布作業系統更新27.3.1，修補被用於攻擊iPhone用戶的零時差漏洞",
-      "link": "https://www.ithome.com.tw/news/181558",
-      "isoDate": "2026-12-22T12:12:29.000Z",
-      "source": "iThome",
+      "title": "美國出口管制再升級！中國半導體協會提「三大訴求」，喊話政府反制",
+      "link": "https://technews.tw/2026/12/23/us-china-chip-and-match-act/",
+      "isoDate": "2026-12-23T01:00:57.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "雀巢證實遭駭，外洩資料可能包含逾百萬組電子郵件地址",
-      "link": "https://www.ithome.com.tw/news/181556",
-      "isoDate": "2026-12-22T12:12:22.000Z",
-      "source": "iThome",
+      "title": "AI 會寫歌卻聽不懂現場音樂：四款模型抓拍子，三款準確率不到二成",
+      "link": "https://technews.tw/2026/12/23/ai-can-create-a-song-in-seconds-but-its-abysmal-at-actually-listening-to-music/",
+      "isoDate": "2026-12-23T00:45:46.000Z",
+      "source": "科技新報",
       "category": "科技"
     }
   ]
