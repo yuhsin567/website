@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-23T08:19:28.865Z",
+  "generated": "2026-12-23T16:17:23.901Z",
   "count": 5,
   "items": [
+    {
+      "title": "火星「乳酪地形」驚現神祕圓洞，科學家揭開極地冰層塌陷之謎",
+      "link": "https://technews.tw/2026/12/23/nasa-images-reveal-perfect-circular-hole-mars-ice/",
+      "isoDate": "2026-12-23T14:03:47.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
       "link": "https://www.ithome.com.tw/news/181610",
@@ -27,13 +34,6 @@
       "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
       "link": "https://www.ithome.com.tw/news/181606",
       "isoDate": "2026-12-23T12:12:18.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Vals AI利用大型語言模型直接設計小型模型，省略傳統訓練程序",
-      "link": "https://www.ithome.com.tw/news/181607",
-      "isoDate": "2026-12-23T12:12:15.000Z",
       "source": "iThome",
       "category": "科技"
     }
