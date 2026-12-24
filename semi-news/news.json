@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-24T09:50:41.494Z",
+  "generated": "2026-12-24T17:01:02.094Z",
   "count": 5,
   "items": [
+    {
+      "title": "哈伯太空望遠鏡 20 年觀測揭開妊神星內部結構，岩石核心外裹約 160 公里厚冰層",
+      "link": "https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "isoDate": "2026-12-24T16:00:16.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元",
       "link": "https://www.ithome.com.tw/news/181645",
@@ -27,13 +34,6 @@
       "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
       "link": "https://www.ithome.com.tw/news/181640",
       "isoDate": "2026-12-24T12:12:23.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "Unit 42與多所大學合作發現DNSSEC快取汙染漏洞，偽造回應可能通過驗證",
-      "link": "https://www.ithome.com.tw/news/181646",
-      "isoDate": "2026-12-24T12:12:14.000Z",
       "source": "iThome",
       "category": "科技"
     }
