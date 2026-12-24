@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-23T21:49:33.617Z",
+  "generated": "2026-12-24T02:14:16.430Z",
   "count": 5,
   "items": [
     {
-      "title": "【科技早餐】英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾！鴻海攜川崎重工在台布局 AI 機器人",
-      "link": "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "isoDate": "2026-12-23T21:30:00.000Z",
-      "source": "科技報橘",
-      "category": "產業"
-    },
-    {
-      "title": "火星「乳酪地形」驚現神祕圓洞，科學家揭開極地冰層塌陷之謎",
-      "link": "https://technews.tw/2026/12/23/nasa-images-reveal-perfect-circular-hole-mars-ice/",
-      "isoDate": "2026-12-23T14:03:47.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
-      "link": "https://www.ithome.com.tw/news/181610",
-      "isoDate": "2026-12-23T12:12:54.000Z",
+      "title": "逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限",
+      "link": "https://www.ithome.com.tw/news/181632",
+      "isoDate": "2026-12-24T09:12:36.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
-      "link": "https://www.ithome.com.tw/news/181611",
-      "isoDate": "2026-12-23T12:12:37.000Z",
+      "title": "OpenAI模型入侵Hugging Face後，全面加強AI研究安全審查",
+      "link": "https://www.ithome.com.tw/news/181631",
+      "isoDate": "2026-12-24T09:12:15.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
-      "link": "https://www.ithome.com.tw/news/181612",
-      "isoDate": "2026-12-23T12:12:23.000Z",
+      "title": "AI代理人發現阿里巴巴模型文件中，包含美國禁止出口至中國的Nvidia高階晶片",
+      "link": "https://www.ithome.com.tw/news/181633",
+      "isoDate": "2026-12-24T09:12:05.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "AWS強化根使用者權限控管，變更管理帳號主要信箱可要求多人核准",
+      "link": "https://www.ithome.com.tw/news/181627",
+      "isoDate": "2026-12-24T09:12:01.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
+      "link": "https://www.ithome.com.tw/news/181617",
+      "isoDate": "2026-12-24T08:12:00.000Z",
       "source": "iThome",
       "category": "科技"
     }
