@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-25T02:53:32.092Z",
+  "generated": "2026-12-25T09:53:25.628Z",
   "count": 5,
   "items": [
     {
-      "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
-      "link": "https://www.ithome.com.tw/news/181604",
-      "isoDate": "2026-12-25T08:12:00.000Z",
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "link": "https://www.ithome.com.tw/news/181673",
+      "isoDate": "2026-12-25T12:12:44.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "瑞薩電子攜手東京新創 Atom，開發人型機器人專用晶片",
-      "link": "https://technews.tw/2026/12/25/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/",
-      "isoDate": "2026-12-25T02:50:54.000Z",
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "link": "https://www.ithome.com.tw/news/181668",
+      "isoDate": "2026-12-25T12:12:43.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "link": "https://www.ithome.com.tw/news/181672",
+      "isoDate": "2026-12-25T12:12:01.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "禁廚餘養豬新制元旦上路，違規罰高達 100 萬、哪些業者迎商機？",
+      "link": "https://technews.tw/2026/12/25/food-waste-pig-farming-regulations-fines-business-opportunities/",
+      "isoDate": "2026-12-25T09:23:11.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "不必等到 AGI，分析指 AI 多代理已可能用情緒手段操控人類判斷",
-      "link": "https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/",
-      "isoDate": "2026-12-25T02:30:29.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "專訪》AI 喧囂下的冷思考，西門子談算力背後的危機與轉機",
-      "link": "https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/",
-      "isoDate": "2026-12-25T02:15:11.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求",
-      "link": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/",
-      "isoDate": "2026-12-25T02:10:01.000Z",
+      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+      "link": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+      "isoDate": "2026-12-25T09:00:20.000Z",
       "source": "科技新報",
       "category": "科技"
     }
