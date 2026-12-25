@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-24T22:29:10.516Z",
+  "generated": "2026-12-25T02:53:32.092Z",
   "count": 5,
   "items": [
     {
-      "title": "哈伯太空望遠鏡 20 年觀測揭開妊神星內部結構，岩石核心外裹約 160 公里厚冰層",
-      "link": "https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "isoDate": "2026-12-24T16:00:16.000Z",
+      "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
+      "link": "https://www.ithome.com.tw/news/181604",
+      "isoDate": "2026-12-25T08:12:00.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "瑞薩電子攜手東京新創 Atom，開發人型機器人專用晶片",
+      "link": "https://technews.tw/2026/12/25/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/",
+      "isoDate": "2026-12-25T02:50:54.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元",
-      "link": "https://www.ithome.com.tw/news/181645",
-      "isoDate": "2026-12-24T12:12:59.000Z",
-      "source": "iThome",
+      "title": "不必等到 AGI，分析指 AI 多代理已可能用情緒手段操控人類判斷",
+      "link": "https://infosecu.technews.tw/2026/12/25/ai-emotional-blackmail/",
+      "isoDate": "2026-12-25T02:30:29.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻",
-      "link": "https://www.ithome.com.tw/news/181642",
-      "isoDate": "2026-12-24T12:12:55.000Z",
-      "source": "iThome",
+      "title": "專訪》AI 喧囂下的冷思考，西門子談算力背後的危機與轉機",
+      "link": "https://infosecu.technews.tw/2026/12/25/ai-hype-siemens-computing-power-crisis-opportunity/",
+      "isoDate": "2026-12-25T02:15:11.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
-      "link": "https://www.ithome.com.tw/news/181641",
-      "isoDate": "2026-12-24T12:12:37.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
-      "link": "https://www.ithome.com.tw/news/181640",
-      "isoDate": "2026-12-24T12:12:23.000Z",
-      "source": "iThome",
+      "title": "美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求",
+      "link": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/",
+      "isoDate": "2026-12-25T02:10:01.000Z",
+      "source": "科技新報",
       "category": "科技"
     }
   ]
