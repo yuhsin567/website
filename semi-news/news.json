@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-25T09:53:25.628Z",
+  "generated": "2026-12-25T17:02:52.129Z",
   "count": 5,
   "items": [
+    {
+      "title": "NASA 靠「海面反光」驗證新方法，未來從微弱星光找系外海洋有譜了",
+      "link": "https://technews.tw/2026/12/26/searching-for-exoplanet-oceans-through-distant-starlight/",
+      "isoDate": "2026-12-25T16:00:39.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "哈伯多波段捕捉超新星 2023ONO，借重「標準燭光」精準校準宇宙膨脹速率",
+      "link": "https://technews.tw/2026/12/26/hubble-captures-supernova-sn-2023ono/",
+      "isoDate": "2026-12-25T16:00:24.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
       "link": "https://www.ithome.com.tw/news/181673",
@@ -21,20 +35,6 @@
       "link": "https://www.ithome.com.tw/news/181672",
       "isoDate": "2026-12-25T12:12:01.000Z",
       "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "禁廚餘養豬新制元旦上路，違規罰高達 100 萬、哪些業者迎商機？",
-      "link": "https://technews.tw/2026/12/25/food-waste-pig-farming-regulations-fines-business-opportunities/",
-      "isoDate": "2026-12-25T09:23:11.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
-      "link": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
-      "isoDate": "2026-12-25T09:00:20.000Z",
-      "source": "科技新報",
       "category": "科技"
     }
   ]
