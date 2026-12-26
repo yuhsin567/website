@@ -1,7 +1,28 @@
 {
-  "generated": "2026-12-26T09:25:59.720Z",
+  "generated": "2026-12-26T16:00:55.386Z",
   "count": 5,
   "items": [
+    {
+      "title": "韋伯望遠鏡可能首度捕捉宇宙初代恆星，遠古星系 Hebe 藏著「第三星族恆星」",
+      "link": "https://technews.tw/2026/12/27/webb-telescope-may-have-detected-population-iii-stars-for-the-first-time/",
+      "isoDate": "2026-12-26T16:00:51.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "NASA 羅曼太空望遠鏡日冕儀遮蔽船底座 β 星逾 99.9999% 星光，直接拍攝系外行星取得大成功",
+      "link": "https://technews.tw/2026/12/27/nasas-roman-space-telescope-turns-off-a-star-in-stunning-technological-breakthrough/",
+      "isoDate": "2026-12-26T16:00:21.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
+    {
+      "title": "罕見雙中子星系統，呈現極端橢圓軌道",
+      "link": "https://technews.tw/2026/12/27/rare-binary-neutron-star-system-reveals-extreme-elliptical-orbit/",
+      "isoDate": "2026-12-26T16:00:15.000Z",
+      "source": "科技新報",
+      "category": "科技"
+    },
     {
       "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
       "link": "https://www.ithome.com.tw/news/181680",
@@ -10,30 +31,9 @@
       "category": "科技"
     },
     {
-      "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
-      "link": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
-      "isoDate": "2026-12-26T08:30:06.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "研究發現癌細胞會互相輸送 DNA 原料，協助彼此撐過化療",
-      "link": "https://technews.tw/2026/12/26/scientists-discover-cancer-cells-help-each-other-to-survive-chemotherapy/",
-      "isoDate": "2026-12-26T07:30:39.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "CBAM 與碳費帶動減碳需求！淨零永續、智慧能源雙展明年 10/27 登場",
-      "link": "https://technews.tw/2026/12/26/net-zero-taiwan/",
-      "isoDate": "2026-12-26T07:03:57.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "低價值麵包蟲殼躍升穿戴黑科技，觸控手背貼片就能無線指揮四足機器人",
-      "link": "https://technews.tw/2026/12/26/scientists-mealworms-electronic-skin-control-robots/",
-      "isoDate": "2026-12-26T07:00:36.000Z",
+      "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
+      "link": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+      "isoDate": "2026-12-26T09:43:59.000Z",
       "source": "科技新報",
       "category": "科技"
     }
