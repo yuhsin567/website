@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-25T22:28:43.094Z",
+  "generated": "2026-12-26T02:45:18.754Z",
   "count": 5,
   "items": [
     {
-      "title": "NASA 靠「海面反光」驗證新方法，未來從微弱星光找系外海洋有譜了",
-      "link": "https://technews.tw/2026/12/26/searching-for-exoplanet-oceans-through-distant-starlight/",
-      "isoDate": "2026-12-25T16:00:39.000Z",
+      "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
+      "link": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+      "isoDate": "2026-12-26T02:30:39.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "哈伯多波段捕捉超新星 2023ONO，借重「標準燭光」精準校準宇宙膨脹速率",
-      "link": "https://technews.tw/2026/12/26/hubble-captures-supernova-sn-2023ono/",
-      "isoDate": "2026-12-25T16:00:24.000Z",
+      "title": "Coinbase 證實存款處理系統有漏洞！駭客搬空約 8,500 萬美元自有資金",
+      "link": "https://infosecu.technews.tw/2026/12/26/coinbase/",
+      "isoDate": "2026-12-26T02:28:15.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
-      "link": "https://www.ithome.com.tw/news/181673",
-      "isoDate": "2026-12-25T12:12:44.000Z",
-      "source": "iThome",
+      "title": "未點名台灣卻可能要買單？美國晶片新法過關，伺服器廠恐增合規成本",
+      "link": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/",
+      "isoDate": "2026-12-26T02:00:35.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
-      "link": "https://www.ithome.com.tw/news/181668",
-      "isoDate": "2026-12-25T12:12:43.000Z",
-      "source": "iThome",
+      "title": "量子電腦真的要來了？Ripple 啟動 XRP 拚 2027 年首季交付驗證者投票",
+      "link": "https://infosecu.technews.tw/2026/12/26/ripple-xrp/",
+      "isoDate": "2026-12-26T01:32:47.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
-      "link": "https://www.ithome.com.tw/news/181672",
-      "isoDate": "2026-12-25T12:12:01.000Z",
-      "source": "iThome",
+      "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
+      "link": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+      "isoDate": "2026-12-26T01:30:54.000Z",
+      "source": "科技新報",
       "category": "科技"
     }
   ]
