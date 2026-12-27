@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-27T14:13:35.703Z",
+  "generated": "2026-12-27T19:26:17.316Z",
   "count": 5,
   "items": [
+    {
+      "title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略",
+      "link": "https://www.ithome.com.tw/news/181684",
+      "isoDate": "2026-12-28T12:12:38.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
     {
       "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
       "link": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
@@ -27,13 +34,6 @@
       "title": "教人型機器人走路該靠物理還是資料？UCLA 教授：兩派各有價值",
       "link": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/",
       "isoDate": "2026-12-27T06:30:31.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活",
-      "link": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
-      "isoDate": "2026-12-27T06:00:05.000Z",
       "source": "科技新報",
       "category": "科技"
     }
