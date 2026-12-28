@@ -1,41 +1,41 @@
 {
-  "generated": "2026-12-28T13:54:31.657Z",
+  "generated": "2026-12-28T23:38:49.284Z",
   "count": 5,
   "items": [
     {
-      "title": "印尼大學網路環境的開源防火牆遭利用，大規模鎖定具有漏洞的WordPress網站，企圖植入Webshell",
-      "link": "https://www.ithome.com.tw/news/181702",
-      "isoDate": "2026-12-28T12:12:52.000Z",
-      "source": "iThome",
+      "title": "沙烏地阿拉伯主權基金將旗下遊戲部門與美商藝電合併為全球遊戲新巨頭",
+      "link": "https://finance.technews.tw/2026/12/29/pif-confirms-savvy-merger-with-ea/",
+      "isoDate": "2026-12-28T23:30:33.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "wolfSSL修補三個用戶端憑證驗證繞過漏洞，若未更新可能導致攻擊者藉此冒充合法用戶端連線",
-      "link": "https://www.ithome.com.tw/news/181698",
-      "isoDate": "2026-12-28T12:12:35.000Z",
-      "source": "iThome",
+      "title": "瑞典團隊開發 3 分鐘檢測法，快速估算退役電動車電池剩餘容量",
+      "link": "https://technews.tw/2026/12/29/a-3-minute-test-could-give-old-ev-batteries-a-second-life/",
+      "isoDate": "2026-12-28T23:20:10.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
-      "link": "https://www.ithome.com.tw/news/181700",
-      "isoDate": "2026-12-28T12:12:09.000Z",
-      "source": "iThome",
+      "title": "微軟推出 Windows XP 經典桌布致敬版，全程沒用生成式 AI",
+      "link": "https://technews.tw/2026/12/29/microsoft-unveils-windows-xp-wallpaper-tribute-created-without-generative-ai/",
+      "isoDate": "2026-12-28T23:10:26.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart網站試圖竊取禮物卡資訊",
-      "link": "https://www.ithome.com.tw/news/181699",
-      "isoDate": "2026-12-28T12:12:05.000Z",
-      "source": "iThome",
+      "title": "兩類糖尿病藥物與較低巴金森氏症風險相關，美研究盼大型臨床實驗驗證",
+      "link": "https://technews.tw/2026/12/29/two-common-types-of-diabetes-drugs-linked-to-lower-risk-of-parkinsons-disease/",
+      "isoDate": "2026-12-28T23:00:01.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "5家上市櫃公司接連揭露資安事件，瑞興銀行與晶豪科技透露遭到駭客攻擊",
-      "link": "https://www.ithome.com.tw/news/181697",
-      "isoDate": "2026-12-28T11:12:36.000Z",
-      "source": "iThome",
-      "category": "科技"
+      "title": "迪士尼用自家 IP 訓練專屬 AI！讓樂園創意設計從數月縮至數天",
+      "link": "https://techorange.com/2026/12/29/disney-adobe-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "isoDate": "2026-12-28T22:00:00.000Z",
+      "source": "科技報橘",
+      "category": "產業"
     }
   ]
 }
