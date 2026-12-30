@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-29T21:43:48.577Z",
+  "generated": "2026-12-30T02:25:34.012Z",
   "count": 5,
   "items": [
     {
-      "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
-      "link": "https://technews.tw/2026/12/29/christmascene/",
-      "isoDate": "2026-12-29T14:10:41.000Z",
+      "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+      "link": "https://www.ithome.com.tw/news/181790",
+      "isoDate": "2026-12-30T08:12:00.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+      "link": "https://www.ithome.com.tw/news/181735",
+      "isoDate": "2026-12-30T08:12:00.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
+      "link": "https://www.ithome.com.tw/news/181671",
+      "isoDate": "2026-12-30T08:12:00.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "勒索軟體集團 Hyflock 宣稱竊得三星 1TB 資料，真實性未獲證實",
+      "link": "https://infosecu.technews.tw/2026/12/30/ransomware-group-hyflock-claims-theft-of-1tb-of-samsung-data/",
+      "isoDate": "2026-12-30T02:20:27.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
-      "link": "https://www.ithome.com.tw/news/181747",
-      "isoDate": "2026-12-29T12:12:48.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器",
-      "link": "https://www.ithome.com.tw/news/181755",
-      "isoDate": "2026-12-29T12:12:39.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "OpenSSH 10.7更換預設金鑰演算法，從Ed25519改用ECDSA P-384",
-      "link": "https://www.ithome.com.tw/news/181758",
-      "isoDate": "2026-12-29T12:12:38.000Z",
-      "source": "iThome",
-      "category": "科技"
-    },
-    {
-      "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
-      "link": "https://www.ithome.com.tw/news/181760",
-      "isoDate": "2026-12-29T12:12:33.000Z",
-      "source": "iThome",
+      "title": "貝瑞：AI 泡沫破了但美股仍可能創高  伺機空輝達",
+      "link": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
+      "isoDate": "2026-12-30T02:15:09.000Z",
+      "source": "科技新報",
       "category": "科技"
     }
   ]
