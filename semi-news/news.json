@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-30T02:25:34.012Z",
+  "generated": "2026-12-30T10:18:18.122Z",
   "count": 5,
   "items": [
     {
-      "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
-      "link": "https://www.ithome.com.tw/news/181790",
-      "isoDate": "2026-12-30T08:12:00.000Z",
+      "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+      "link": "https://www.ithome.com.tw/news/181797",
+      "isoDate": "2026-12-30T12:12:56.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
-      "link": "https://www.ithome.com.tw/news/181735",
-      "isoDate": "2026-12-30T08:12:00.000Z",
+      "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+      "link": "https://www.ithome.com.tw/news/181800",
+      "isoDate": "2026-12-30T12:12:54.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
-      "link": "https://www.ithome.com.tw/news/181671",
-      "isoDate": "2026-12-30T08:12:00.000Z",
+      "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+      "link": "https://www.ithome.com.tw/news/181799",
+      "isoDate": "2026-12-30T12:12:10.000Z",
       "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "勒索軟體集團 Hyflock 宣稱竊得三星 1TB 資料，真實性未獲證實",
-      "link": "https://infosecu.technews.tw/2026/12/30/ransomware-group-hyflock-claims-theft-of-1tb-of-samsung-data/",
-      "isoDate": "2026-12-30T02:20:27.000Z",
-      "source": "科技新報",
+      "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
+      "link": "https://www.ithome.com.tw/news/181802",
+      "isoDate": "2026-12-30T12:12:04.000Z",
+      "source": "iThome",
       "category": "科技"
     },
     {
-      "title": "貝瑞：AI 泡沫破了但美股仍可能創高  伺機空輝達",
-      "link": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
-      "isoDate": "2026-12-30T02:15:09.000Z",
-      "source": "科技新報",
+      "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
+      "link": "https://www.ithome.com.tw/news/181792",
+      "isoDate": "2026-12-30T11:12:43.000Z",
+      "source": "iThome",
       "category": "科技"
     }
   ]
