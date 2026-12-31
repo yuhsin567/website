@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-30T18:16:14.238Z",
+  "generated": "2026-12-31T00:19:49.456Z",
   "count": 5,
   "items": [
     {
-      "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
-      "link": "https://www.ithome.com.tw/news/181797",
-      "isoDate": "2026-12-30T12:12:56.000Z",
-      "source": "iThome",
+      "title": "SK 海力士砸 69 億美元採購艾司摩爾 DUV 設備，2 年內分批交付",
+      "link": "https://technews.tw/2026/12/31/sk-hynix-to-buy-6-9-billion-worth-of-duv-chipmaking-tools-from-asml/",
+      "isoDate": "2026-12-31T00:15:08.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
-      "link": "https://www.ithome.com.tw/news/181800",
-      "isoDate": "2026-12-30T12:12:54.000Z",
-      "source": "iThome",
+      "title": "Dripwriter 可偽造 Google 文件編輯歷程，寫作者自證清白管道又遭挑戰",
+      "link": "https://infosecu.technews.tw/2026/12/31/theres-now-ai-tools-that-will-fake-slow-burn-work-for-you-to-avoid-detection/",
+      "isoDate": "2026-12-31T00:10:40.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
-      "link": "https://www.ithome.com.tw/news/181799",
-      "isoDate": "2026-12-30T12:12:10.000Z",
-      "source": "iThome",
+      "title": "日經指數歲末收盤首度突破 6 萬點，全年漲幅創高",
+      "link": "https://finance.technews.tw/2026/12/31/nikkei-closes-year-above-60000-record-gains/",
+      "isoDate": "2026-12-31T00:05:43.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
-      "link": "https://www.ithome.com.tw/news/181802",
-      "isoDate": "2026-12-30T12:12:04.000Z",
-      "source": "iThome",
+      "title": "Rapidus 攜手 NVIDIA 布局 AI 晶圓廠，日本半導體復興尋求新突破",
+      "link": "https://technews.tw/2026/12/31/japans-rapidus-taps-nvidia-to-speed-up-chipmaking/",
+      "isoDate": "2026-12-31T00:00:52.000Z",
+      "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
-      "link": "https://www.ithome.com.tw/news/181792",
-      "isoDate": "2026-12-30T11:12:43.000Z",
-      "source": "iThome",
+      "title": "韓國出版業聯手向 AI 議價，台灣呢？",
+      "link": "https://finance.technews.tw/2026/12/31/worried-by-ai-data-collectors-south-korean-publishers-team-up-to-negotiate-book-deals/",
+      "isoDate": "2026-12-30T23:50:30.000Z",
+      "source": "科技新報",
       "category": "科技"
     }
   ]
