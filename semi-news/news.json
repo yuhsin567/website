@@ -1,39 +1,39 @@
 {
-  "generated": "2027-01-01T02:26:23.618Z",
+  "generated": "2027-01-01T10:41:45.655Z",
   "count": 5,
   "items": [
     {
-      "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
-      "link": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/",
-      "isoDate": "2027-01-01T02:25:42.000Z",
+      "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+      "link": "https://www.ithome.com.tw/news/181859",
+      "isoDate": "2027-01-01T12:01:07.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+      "link": "https://www.ithome.com.tw/news/181858",
+      "isoDate": "2027-01-01T11:01:19.000Z",
+      "source": "iThome",
+      "category": "科技"
+    },
+    {
+      "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場",
+      "link": "https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/",
+      "isoDate": "2027-01-01T09:00:51.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
-      "link": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
-      "isoDate": "2027-01-01T02:15:40.000Z",
+      "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂",
+      "link": "https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/",
+      "isoDate": "2027-01-01T08:45:48.000Z",
       "source": "科技新報",
       "category": "科技"
     },
     {
-      "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
-      "link": "https://technews.tw/2027/01/01/intel-cip/",
-      "isoDate": "2027-01-01T02:00:54.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
-      "link": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
-      "isoDate": "2027-01-01T02:00:20.000Z",
-      "source": "科技新報",
-      "category": "科技"
-    },
-    {
-      "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
-      "link": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
-      "isoDate": "2027-01-01T01:30:39.000Z",
+      "title": "血液檢查可揪出 75% 阿茲海默症誤判，台灣參與跨國研究",
+      "link": "https://technews.tw/2027/01/01/a-simple-blood-test-catches-3-out-of-4-alzheimers-diagnostic-errors/",
+      "isoDate": "2027-01-01T08:30:56.000Z",
       "source": "科技新報",
       "category": "科技"
     }
